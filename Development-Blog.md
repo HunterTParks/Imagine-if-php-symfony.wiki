@@ -5,6 +5,10 @@ I started today programming the registration. Due to the fact I couldn't configu
 Once I committed to encrypting the user's password in the controller, it was smooth sailing from there. I could finally test database connections (all connections are good) and actually register users.
 
 However, I am not certain encrypting passwords in the Controller is as safe as Symfony encrypting it for me. I will have to ask somebody for a second opinion on that matter. I am going to add that to my to-do list so I don't forget it.
+
+Hunter
+
+EOF
 ***
 # Development Blog #1 10/28/17
 
@@ -21,6 +25,7 @@ I am making great progress with learning a new framework and creating this proje
 And also this project is for my friend who needs it.
 
 Hunter
+
 EOF
 
 
