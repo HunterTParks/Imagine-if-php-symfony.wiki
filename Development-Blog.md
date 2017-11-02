@@ -1,5 +1,19 @@
+# Development Blog #3 11/1/17
+### Progress so far
+User authentication and registration is completed. It was a little easier than I imagined due to Symfony handling some of the back-end logic. As of right now, I have started projecting a list of the users from the database using a javascript-written plugin known as Jsgrid.
+
+Progress is picking up its pace as I am starting to get used to this framework and its many components. I no longer have to read the documentation to implement simple features anymore; which will speed development along nicely.
+
+My only complaint with Symfony is the use of Twig, the template markup component. It is a little too frustrating to use in place of basic HTML as it has, so far, not proved to be more reliable than its counterpart. 
+
+Other than that, Symfony's components are extremely useful and I look forward to using some more of them. After I have fully implemented the user list, I plan on creating another branch to try my hand at the Mailer component. Good luck to me on that.
+
+Hunter
+
+EOF
+***
 # Development Blog #2 10/28/17
-### Progress today
+### Progress so far
 I started today programming the registration. Due to the fact I couldn't configure the registration controller to accept the UserPasswordEncoder as an argument (Needed a value other than NULL), I decided to manually encrypt the password instead of Symfony doing it for me. 
 
 Once I committed to encrypting the user's password in the controller, it was smooth sailing from there. I could finally test database connections (all connections are good) and actually register users.
